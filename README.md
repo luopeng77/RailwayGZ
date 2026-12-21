@@ -4,7 +4,7 @@
 
 ## Overview
 
-RailwayGZ is a high-resolution remote sensing dataset developed for railway semantic segmentation, with particular emphasis on distinguishing ground-level and elevated railway structures.
+RailForm-60K is a high-resolution remote sensing dataset developed for railway semantic segmentation, with particular emphasis on distinguishing ground-level and elevated railway structures.
 
 The dataset consists of 60,375 annotated remote sensing images with three semantic classes:
 
