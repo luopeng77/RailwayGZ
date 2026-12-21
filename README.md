@@ -16,19 +16,35 @@ The dataset provides pixel-level annotations to support railway infrastructure e
 
 ## Dataset
 
-A subset of 100 annotated image-mask pairs is provided for preliminary access.
+A sample of 100 annotated image–mask pairs is available for preliminary access.
 
 | Dataset | Number of Images | Availability |
-|---|---:|---|
-| Sample Dataset | 100 | Sample release |
+| --- | ---: | --- |
+| Sample Dataset | 100 | Available |
 | Complete Dataset | 60,375 | Coming soon |
+
+The 100 sample pairs were selected from the fixed 1,000-tile validation subset used in the experiments. They cover 91 railway corridor names and include:
+
+- 62 tiles with ground-level railway only
+- 25 tiles containing both ground-level and elevated railway
+- 13 tiles with elevated railway only
+
+This is a validation-derived sample and is not a random sample from all 60,375 images.
+
+Each image and its corresponding mask are 1024 × 1024 TIFF files with matching filenames. The masks are single-band TIFFs with the following pixel values:
+
+| Pixel Value | Class |
+| ---: | --- |
+| 0 | Background |
+| 16 | Ground-level railway |
+| 19 | Elevated railway |
 
 ### Download
 
-The sample dataset can be downloaded from the following link:
+The sample dataset can be downloaded from Baidu Netdisk:
 
-- **Baidu Netdisk:** [BAIDU_NETDISK_LINK]
-- **Extraction Code:** [EXTRACTION_CODE]
+- **Baidu Netdisk:** [Download RailwayGZ_Sample100_20261221.zip](https://pan.baidu.com/s/153muuu_-vbLJzFE6GI_Fiw?pwd=rail)
+- **Extraction code:** `rail`
 
 The complete dataset will be publicly released upon acceptance of the associated paper.
 
@@ -39,7 +55,7 @@ The source code, including model implementation, training scripts, and inference
 ## Release Plan
 
 - [x] Project repository
-- [ ] Sample dataset (100 image-mask pairs)
+- [x] Sample dataset (100 image–mask pairs)
 - [ ] Complete dataset
 - [ ] Model implementation
 - [ ] Training and inference scripts
