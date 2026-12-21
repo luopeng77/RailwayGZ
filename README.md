@@ -1,6 +1,6 @@
-# RailwayGZ
+# RailForm-60K
 
-**A High-Resolution Remote Sensing Dataset for Ground-Level and Elevated Railway Semantic Segmentation**
+**RailForm-60K: A Satellite Imagery Dataset and a Geometry-Aware Method for Mapping Ground-Level and Elevated Railways**
 
 ## Overview
 
