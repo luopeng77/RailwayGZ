@@ -23,15 +23,15 @@ A sample of 100 annotated image–mask pairs is available for preliminary access
 | Sample Dataset | 100 | Available |
 | Complete Dataset | 60,375 | Coming soon |
 
-The 100 sample pairs were selected from the fixed 1,000-tile validation subset used in the experiments. They cover 91 railway corridor names and include:
+The 100 sample pairs were selected from the validation split used in the experiments. They cover 91 railway corridor names and include:
 
 - 62 tiles with ground-level railway only
 - 25 tiles containing both ground-level and elevated railway
 - 13 tiles with elevated railway only
 
-This is a validation-derived sample and is not a random sample from all 60,375 images.
+This is a validation-derived sample and is not a random sample from the complete 60,375-image dataset. It is intended for format inspection and preliminary qualitative evaluation, not for benchmarking against the full-test metrics reported in the paper.
 
-Each image and its corresponding mask are 1024 × 1024 TIFF files with matching filenames. The masks are single-band TIFFs with the following pixel values:
+Each image and its corresponding mask are 1024 × 1024 TIFF files with matching filenames, at a ground sampling distance (GSD) of 0.6 m. The masks are single-band TIFFs with the following pixel values:
 
 | Pixel Value | Class |
 | ---: | --- |
